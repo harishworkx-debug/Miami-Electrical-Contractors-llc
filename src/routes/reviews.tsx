@@ -15,13 +15,13 @@ export const Route = createFileRoute("/reviews")({
       {
         name: "description",
         content:
-          "Read verified customer reviews for Miami Electrical Contractors. 5.0 Google rating from residential and commercial clients across Miami-Dade County.",
+          "Read verified customer reviews for Miami Electrical Contractors from residential and commercial clients across Miami-Dade County.",
       },
       { property: "og:title", content: "Customer Reviews | Miami Electrical Contractors" },
       {
         property: "og:description",
         content:
-          "Read verified customer reviews for Miami Electrical Contractors. 5.0 Google rating from residential and commercial clients across Miami-Dade County.",
+          "Read verified customer reviews for Miami Electrical Contractors from residential and commercial clients across Miami-Dade County.",
       },
       { property: "og:url", content: `${site.url}/reviews` },
     ],
@@ -74,7 +74,7 @@ function Reviews() {
                 Verified Google Reviews
               </div>
               <h1 className="mt-5 font-display text-5xl md:text-6xl font-semibold leading-[1.05]">
-                5 stars from <span className="text-gradient">South Florida</span>.
+                Client reviews from <span className="text-gradient">South Florida</span>.
               </h1>
               <p className="mt-6 max-w-xl text-white/70 text-lg">
                 Real customer feedback from homeowners, condominium associations, and commercial
@@ -84,13 +84,12 @@ function Reviews() {
             <div className="rounded-3xl glass-dark p-8 text-center">
               <div className="inline-flex items-center justify-center gap-2 mb-2">
                 <GoogleIcon className="h-8 w-8" />
-                <span className="font-semibold text-white/90">Google Rating</span>
+                <span className="font-semibold text-white/90">Google Reviews</span>
               </div>
-              <div className="text-6xl font-display font-semibold text-primary">5.0</div>
               <div className="mt-3 flex justify-center">
-                <GoogleStars className="h-5 w-5" />
+                <GoogleStars className="h-6 w-6" />
               </div>
-              <div className="mt-2 text-sm text-white/70">Verified Google Business Profile Rating</div>
+              <div className="mt-2 text-sm text-white/70">Verified Google Business Profile Feedback</div>
               <div className="mt-6 flex flex-col gap-2.5">
                 <a
                   href={site.googleBusinessProfileUrl}

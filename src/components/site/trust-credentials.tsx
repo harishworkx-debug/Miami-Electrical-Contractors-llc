@@ -12,7 +12,7 @@ export function TrustCredentials() {
               Verifiable Credentials & Insurance
             </div>
             <h2 className="mt-4 font-display text-3xl md:text-5xl font-semibold leading-tight text-secondary">
-              State Licensed & Fully Insured.
+              Licensed & Fully Insured.
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground text-sm md:text-base leading-relaxed">
               Every factual claim and credential we present is verifiable. As a professional electrical contractor serving South Florida, we protect our clients with state licensing, comprehensive liability insurance, and strict code compliance.
@@ -31,7 +31,7 @@ export function TrustCredentials() {
                 Coverage Proof
               </div>
               <h3 className="mt-1 font-display text-xl font-semibold text-secondary">
-                $2,000,000 Insurance
+                Comprehensive Insurance
               </h3>
               <div className="mt-2 inline-block rounded-md bg-secondary/5 dark:bg-white/5 px-2.5 py-1 text-xs font-mono font-semibold text-secondary">
                 Liability + Workers' Comp
@@ -46,28 +46,28 @@ export function TrustCredentials() {
             </div>
           </div>
 
-          {/* Card 2: Upfront Written Pricing */}
+          {/* Card 2: Professional Standards */}
           <div className="rounded-2xl border border-border bg-card p-6 flex flex-col justify-between hover:border-primary/40 hover:shadow-sm transition">
             <div>
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400">
                 <FileText className="h-6 w-6" />
               </div>
               <div className="mt-5 text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-                Transparent Pricing
+                Professional Standards
               </div>
               <h3 className="mt-1 font-display text-xl font-semibold text-secondary">
-                Upfront Pricing
+                Licensed Electricians
               </h3>
               <div className="mt-2 inline-block rounded-md bg-secondary/5 dark:bg-white/5 px-2.5 py-1 text-xs font-mono font-semibold text-secondary">
-                Written Estimates
+                Journeymen & Masters
               </div>
               <p className="mt-3 text-xs text-muted-foreground leading-relaxed">
-                Clear, detailed written estimates before any work begins. You approve the scope and cost upfront with no surprises or hidden fees.
+                Every project is managed with safety protocols, code compliance, and clear communication from initial consultation to final completion.
               </p>
             </div>
             <div className="mt-5 pt-3 border-t border-border flex items-center gap-1.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
               <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
-              <span>Fixed written quotes</span>
+              <span>Code-compliant execution</span>
             </div>
           </div>
 

@@ -143,7 +143,7 @@ function ServicesIndex() {
 
       <CtaBand
         title="Not sure which service you need?"
-        subtitle="Call a licensed Miami electrician — we'll help you diagnose the issue and quote you a fair, fixed price."
+        subtitle="Call a licensed Miami electrician — we'll help you diagnose the issue and walk you through next steps."
       />
     </div>
   );

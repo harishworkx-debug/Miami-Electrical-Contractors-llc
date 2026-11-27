@@ -46,7 +46,7 @@ export const Route = createFileRoute("/$slug")({
         },
         "commercial-electrician-miami-fl": {
           title: "Commercial Electrician in Miami, FL | Miami Electrical Contractors",
-          desc: "State-certified commercial electrical contractor in Miami, FL. 3-phase power, switchgear, tenant build-outs, and commercial code corrections.",
+          desc: "Licensed commercial electrical contractor in Miami, FL. 3-phase power, switchgear, tenant build-outs, and commercial code corrections.",
         },
         "residential-electrician-miami-fl": {
           title: "Residential Electrician in Miami, FL | Miami Electrical Contractors",
@@ -148,7 +148,7 @@ export const Route = createFileRoute("/$slug")({
       ? "Electrician in Miami, FL | Miami Electrical Contractors"
       : `Electrician in ${l.city}, FL | Miami Electrical Contractors`;
     const desc = isMiami
-      ? "State-certified electrical contractor serving Miami, FL. 24/7 emergency service, residential, commercial, panel upgrades, and repairs."
+      ? "Licensed electrical contractor serving Miami, FL. 24/7 emergency service, residential, commercial, panel upgrades, and repairs."
       : `Licensed electrical contractor serving ${l.city}, FL. 24/7 emergency electrical service, panel upgrades, and repairs. Call ${site.phone}.`;
     const crumbs: Crumb[] = [
       { label: "Home", to: "/" },
@@ -441,16 +441,16 @@ function ServicePageView({ service: s }: { service: Service }) {
             </div>
           </div>
 
-          {/* Pricing Guidance & Transparent Cost Factors */}
+          {/* Service Guidance & Scope Factors */}
           <div className="mt-12 rounded-3xl border border-border bg-gradient-to-b from-card to-surface p-7 shadow-elegant">
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-              Pricing Transparency
+              Scope Transparency
             </div>
             <h2 className="mt-2 font-display text-2xl md:text-3xl font-semibold text-secondary">
-              Cost Factors & Written Estimate Guarantee
+              Project Engineering & Evaluation Factors
             </h2>
             <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-              We never use misleading phone quotes or arbitrary flat rates. Every electrical job is unique to your building's existing wiring, panel condition, and municipal code requirements. Below are the actual engineering factors that determine project costs:
+              Every electrical job is unique to your building's existing wiring, panel condition, and municipal code requirements. Below are the actual engineering factors that determine project scope and execution:
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 text-xs text-muted-foreground">
               <div className="rounded-2xl border border-border bg-card p-4">
@@ -472,7 +472,7 @@ function ServicePageView({ service: s }: { service: Service }) {
             </div>
             <div className="mt-5 pt-4 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="text-xs text-muted-foreground">
-                <strong className="text-secondary font-semibold">Our Pricing Promise:</strong> You receive a comprehensive, itemized written estimate before any work commences. No surprise charges, ever.
+                <strong className="text-secondary font-semibold">Our Service Promise:</strong> You receive a comprehensive review of work before any installation commences. Code-compliant craftsmanship, always.
               </div>
               <Link to="/contact" className="btn-primary text-xs py-2 px-4 shrink-0">
                 Request Electrical Service
@@ -535,7 +535,7 @@ function ServicePageView({ service: s }: { service: Service }) {
               Talk to a licensed electrician
             </div>
             <p className="mt-2 text-sm text-white/70">
-              Florida State Certified Electrician. Upfront written pricing & same-day response.
+              Florida Licensed Electrician. Fast, reliable & same-day response.
             </p>
             <div className="mt-5 space-y-3">
               <a
@@ -594,7 +594,7 @@ function ServicePageView({ service: s }: { service: Service }) {
 
       <CtaBand
         title={`Book ${s.title.toLowerCase()} in Miami today.`}
-        subtitle="Florida Licensed Electrical Contractor · $2M Insured · Upfront Written Pricing."
+        subtitle="Florida Licensed Electrical Contractor · 24/7 Emergency Service."
       />
     </div>
   );
@@ -633,19 +633,19 @@ function LocationPageView({ location: l }: { location: Location }) {
   const valuePillars = localData?.localValuePillars || [
     {
       title: `State Licensed in ${l.city}`,
-      desc: "Florida Certified Electrical Contractor authorized to pull permits across Miami-Dade County.",
+      desc: "Licensed Florida Electrical Contractor authorized to pull permits across Miami-Dade County.",
     },
     {
       title: "Rapid Municipal Dispatch",
       desc: `${l.response}. Fully-stocked service vehicles ready for immediate troubleshooting and repair.`,
     },
     {
-      title: "$2,000,000 Insurance Coverage",
+      title: "Comprehensive Insurance",
       desc: "Full commercial general liability and workers' compensation coverage protecting your property.",
     },
     {
-      title: "Upfront Written Pricing",
-      desc: "Transparent flat-rate quotes provided in writing before any electrical work begins.",
+      title: "Code-Compliant Craftsmanship",
+      desc: "High standards of safety and compliance provided before any electrical work begins.",
     },
   ];
 
@@ -761,7 +761,7 @@ function LocationPageView({ location: l }: { location: Location }) {
             </div>
             <div className="flex items-center gap-1.5 text-xs text-emerald-600 dark:text-emerald-400 font-medium">
               <CheckCircle2 className="h-4 w-4" />
-              <span>State Certified · Licensed & Insured</span>
+              <span>Licensed & Insured</span>
             </div>
           </div>
 
@@ -974,7 +974,7 @@ function LocationPageView({ location: l }: { location: Location }) {
 
       <CtaBand
         title={`Need an electrician in ${l.city} right now?`}
-        subtitle={`State Certified Electrical Contractor serving ${l.city} with 24/7 emergency response and upfront written pricing.`}
+        subtitle={`Licensed Electrical Contractor serving ${l.city} with 24/7 emergency response.`}
       />
     </div>
   );

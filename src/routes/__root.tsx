@@ -81,7 +81,7 @@ const orgSchema = {
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "license",
-    name: "Florida Certified Electrical Contractor",
+    name: "Florida Licensed Electrical Contractor",
     recognizedBy: {
       "@type": "GovernmentOrganization",
       name: "Florida Department of Business and Professional Regulation",

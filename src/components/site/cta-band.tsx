@@ -21,7 +21,7 @@ export function CtaBand({
         <div className="relative grid gap-10 md:grid-cols-[1.4fr_1fr] items-center">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs uppercase tracking-[0.18em] text-primary">
-              24/7 Emergency · Upfront Pricing
+              24/7 Emergency Service
             </div>
             <h2 className="mt-5 font-display text-3xl md:text-5xl font-semibold leading-tight">
               {title}

@@ -39,7 +39,7 @@ function About() {
         <div className="absolute inset-0 bg-gradient-to-br from-secondary via-secondary/85 to-secondary/60" />
         <div className="relative container-x py-24">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-primary border border-white/10">
-            <ShieldCheck className="h-3.5 w-3.5" /> Veteran Owned · {site.licenseShort} · {site.insuranceCoverageShort}
+            <ShieldCheck className="h-3.5 w-3.5" /> Veteran Owned · {site.licenseShort}
           </div>
           <h1 className="mt-5 font-display text-5xl md:text-6xl font-semibold leading-[1.05] max-w-3xl">
             A different kind of <span className="text-gradient">electrical contractor</span>.
@@ -61,10 +61,10 @@ function About() {
           </h2>
           <div className="mt-6 space-y-4 text-muted-foreground leading-relaxed">
             <p>
-              Founded by U.S. military veterans and licensed Florida Master Electricians, <strong>{site.legalName}</strong> was established to bring accountability, military precision, and transparent pricing to South Florida's electrical contracting sector.
+              Founded by U.S. military veterans and licensed Florida Master Electricians, <strong>{site.legalName}</strong> was established to bring accountability, military precision, and dependable craftsmanship to South Florida's electrical contracting sector.
             </p>
             <p>
-              Operating as a certified electrical contractor, we maintain full compliance with the Florida Building Code (8th Edition 2023), the National Electrical Code (NEC NFPA 70), and Miami-Dade County High-Velocity Hurricane Zone (HVHZ) requirements.
+              Operating as a licensed electrical contractor, we maintain full compliance with the Florida Building Code (8th Edition 2023), the National Electrical Code (NEC NFPA 70), and Miami-Dade County High-Velocity Hurricane Zone (HVHZ) requirements.
             </p>
             <p>
               Every project is managed by qualified journeymen and master electricians with verified credentials. We maintain <strong>{site.insuranceCoverage}</strong> to ensure complete peace of mind on every residential, commercial, and industrial property we service.

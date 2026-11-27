@@ -197,7 +197,7 @@ function Home() {
           >
             <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-primary border border-white/10">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Veteran Owned · {site.licenseShort} · {site.insuranceCoverageShort}
+              Veteran Owned · {site.licenseShort}
             </div>
             <h1 className="mt-6 font-display text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.02]">
               <span className="text-gradient">Miami</span> Electrician &<br />
@@ -247,7 +247,7 @@ function Home() {
                 </div>
               </div>
               <p className="mt-4 text-sm text-white/70">
-                A licensed Miami electrician answers every call. Upfront pricing. Same-day service.
+                A licensed Miami electrician answers every call. Prompt dispatch. Same-day service.
               </p>
               <div className="mt-5 flex flex-col gap-3">
                 <a
@@ -262,8 +262,8 @@ function Home() {
               </div>
               <div className="mt-6 grid grid-cols-3 gap-3 text-center">
                 <div className="rounded-xl bg-white/5 p-3">
-                  <div className="text-lg font-semibold text-primary">5.0</div>
-                  <div className="text-[10px] uppercase tracking-widest text-white/60">Rating</div>
+                  <div className="text-lg font-semibold text-primary">100%</div>
+                  <div className="text-[10px] uppercase tracking-widest text-white/60">Licensed</div>
                 </div>
                 <div className="rounded-xl bg-white/5 p-3">
                   <div className="text-lg font-semibold text-primary">60 min</div>
@@ -592,7 +592,7 @@ function Home() {
               {
                 step: "02",
                 title: "On-Site Consultation",
-                body: "We diagnose on-site and quote a fixed, upfront price.",
+                body: "We diagnose on-site and explain the complete project scope.",
               },
               {
                 step: "03",

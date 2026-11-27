@@ -153,18 +153,17 @@ export function GoogleReviewsSection({
             <div className="flex items-center justify-between pb-4 border-b border-border">
               <div className="flex items-center gap-2.5">
                 <GoogleIcon className="h-7 w-7" />
-                <span className="font-semibold text-secondary text-base">Google Rating</span>
+                <span className="font-semibold text-secondary text-base">Google Reviews</span>
               </div>
               <span className="rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
                 VERIFIED
               </span>
             </div>
 
-            <div className="mt-5 flex items-baseline gap-3">
-              <span className="font-display text-5xl font-bold text-secondary">5.0</span>
+            <div className="mt-5 flex items-center gap-3">
               <div>
-                <GoogleStars className="h-5 w-5" />
-                <div className="mt-1 text-xs font-medium text-muted-foreground">
+                <GoogleStars className="h-6 w-6" />
+                <div className="mt-1.5 text-xs font-medium text-muted-foreground">
                   Genuine Google Customer Feedback
                 </div>
               </div>

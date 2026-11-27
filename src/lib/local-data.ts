@@ -264,7 +264,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
     localFaqs: [
       {
         q: "How do you coordinate electrical work in Brickell or Downtown Miami high-rises?",
-        a: "We work directly with your condominium management office. We submit our Florida electrical license, proof of $2,000,000 liability insurance and workers' compensation (COI), secure freight elevator access, and work strictly within building hours (typically 9:00 AM - 4:30 PM M-F).",
+        a: "We work directly with your condominium management office. We submit our Florida electrical license, proof of comprehensive liability insurance and workers' compensation (COI), secure freight elevator access, and work strictly within building hours (typically 9:00 AM - 4:30 PM M-F).",
       },
       {
         q: "What is required for Miami-Dade 30-Year or 40-Year Electrical Recertification?",
@@ -640,7 +640,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
       },
       {
         q: "Can you provide a Certificate of Insurance (COI) for Doral commercial property managers?",
-        a: "Yes. We carry $2,000,000 commercial general liability and statutory workers' compensation insurance, and we issue property-specific COIs within hours of request.",
+        a: "Yes. We carry comprehensive commercial general liability and statutory workers' compensation insurance, and we issue property-specific COIs within hours of request.",
       },
     ],
   },
@@ -925,7 +925,7 @@ export const serviceDetailsBySlug: Record<
       "Live master electrician dispatch 24 hours a day, 365 days a year",
       "Average arrival time under 60 minutes across Miami-Dade County",
       "Fully stocked emergency service vans with commercial parts",
-      "Flat, upfront pricing agreed upon before any tool touches your panel",
+      "Clear project scope agreed upon before any tool touches your panel",
     ],
   },
 
@@ -1010,7 +1010,7 @@ export const serviceDetailsBySlug: Record<
         "Engineered plans required for services over 400A or assemblies over 100 occupants. Requires rough, emergency lighting test, and final inspection.",
     },
     whyChoose: [
-      "Full $2,000,000 commercial liability coverage and statutory workers' comp",
+      "Comprehensive commercial liability coverage and statutory workers' comp",
       "Dedicated commercial project managers for tenant build-outs",
       "Night and weekend shifts to protect active operations",
       "Experienced with Miami-Dade 30-Year/40-Year commercial recertifications",

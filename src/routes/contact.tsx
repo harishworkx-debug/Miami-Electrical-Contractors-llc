@@ -96,7 +96,7 @@ function Contact() {
             Talk to a <span className="text-gradient">Miami electrician</span> now.
           </h1>
           <p className="mt-6 max-w-xl text-white/70 text-lg">
-            Live dispatcher 24/7. Upfront pricing. Same-day service anywhere in Miami-Dade County.
+            Live dispatcher 24/7. Prompt response. Same-day service anywhere in Miami-Dade County.
           </p>
         </div>
       </section>

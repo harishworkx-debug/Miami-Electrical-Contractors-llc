@@ -13,12 +13,12 @@ export const site = {
   zip: "33101",
   hours: "Open 24 Hours · Mon – Sun",
   email: "estimates@miamielectrician.com",
-  tagline: "Veteran-Owned & State-Licensed Electrical Contractor · Miami, FL",
-  licenseNumber: "Florida State Certified Electrical Contractor",
+  tagline: "Veteran-Owned & Licensed Electrical Contractor · Miami, FL",
+  licenseNumber: "Florida Licensed Electrical Contractor",
   licenseShort: "Licensed & Insured",
   dbprLicenseUrl: "https://www.myfloridalicense.com/wl11.asp",
-  insuranceCoverage: "$2,000,000 Commercial General Liability & Full Workers' Comp",
-  insuranceCoverageShort: "$2M Coverage",
+  insuranceCoverage: "Commercial General Liability & Full Workers' Comp",
+  insuranceCoverageShort: "",
   warrantyTerms: "",
   warrantyShort: "",
   googleBusinessProfileUrl: "https://maps.google.com/?q=Miami+Electrical+Contractors+Miami+FL",
@@ -59,14 +59,14 @@ export type Service = {
 const WHY_US_DEFAULT = [
   "Veteran-owned, licensed Florida electrical contractor",
   "Live 24/7 dispatch — 60-minute response in Miami-Dade",
-  "Flat, upfront pricing with written quotes",
+  "Clear project scopes and dependable service",
   "Permits pulled and all work inspected to code",
 ];
 
 const PROCESS_DEFAULT = [
   {
     title: "On-Site Consultation",
-    body: "We diagnose on-site and provide a fixed, written price before any work begins.",
+    body: "We diagnose on-site and explain the complete scope before any work begins.",
   },
   {
     title: "Scheduled Service",
@@ -95,7 +95,7 @@ export const services: Service[] = [
       "Live dispatcher answers 24/7/365",
       "60-minute average arrival in Miami-Dade",
       "Fully-stocked emergency service vans",
-      "Transparent, upfront emergency pricing",
+      "Transparent emergency dispatch",
     ],
     features: [
       "Storm and flood damage assessment",
@@ -157,7 +157,7 @@ export const services: Service[] = [
     group: "Repair",
     benefits: [
       "Same-day repair appointments",
-      "Fixed diagnostic fee credited toward the repair",
+      "Diagnostic fee credited toward the repair",
       "Thermal imaging and circuit tracing",
       "Written report of every finding",
     ],
@@ -178,7 +178,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do you charge to diagnose an issue?",
-        a: "We charge a flat, upfront diagnostic fee that is credited toward the repair once approved.",
+        a: "We evaluate your system on-site and provide an honest assessment before starting any repair.",
       },
       {
         q: "Can you finish repairs same day?",
@@ -484,7 +484,7 @@ export const services: Service[] = [
     benefits: [
       "Licensed, insured and veteran-owned",
       "Same-day residential appointments",
-      "Flat, upfront pricing — no surprises",
+      "Detailed project scopes — no surprises",
       "Clean, code-compliant workmanship",
     ],
     features: [
@@ -1392,7 +1392,7 @@ export const reviews: GoogleReview[] = [
     guideStats: "Local Guide · 38 reviews · 19 photos",
     service: "24/7 Emergency Electrical Repair",
     positives: ["Responsiveness", "Punctuality", "Professionalism", "Value"],
-    text: "Had a complete power failure in our Brickell condo late on a Saturday night with family in town. The main breaker was humming and wouldn't reset. Called Miami Electrician and their master electrician arrived in 35 minutes flat! Diagnosed a scorched breaker busbar, replaced the faulty hardware safely, and restored power before midnight. Transparent flat pricing with zero midnight gouging.",
+    text: "Had a complete power failure in our Brickell condo late on a Saturday night with family in town. The main breaker was humming and wouldn't reset. Called Miami Electrician and their master electrician arrived in 35 minutes flat! Diagnosed a scorched breaker busbar, replaced the faulty hardware safely, and restored power before midnight. Honest, professional service with zero midnight gouging.",
     ownerReply: "Thank you Carlos! We take pride in 24/7 rapid response across Miami-Dade. So glad we could get your power safely back on for your family.",
   },
   {
@@ -1465,11 +1465,11 @@ export const reviews: GoogleReview[] = [
 export const generalFaqs = [
   {
     q: "Are you licensed and insured in Florida?",
-    a: "Yes. Miami Electrical Contractors is a Florida State Certified Electrical Contractor, carries $2,000,000 in commercial general liability insurance, full statutory workers' compensation, and is veteran-owned.",
+    a: "Yes. Miami Electrical Contractors is a licensed Florida electrical contractor, carries comprehensive commercial general liability insurance, full statutory workers' compensation, and is veteran-owned.",
   },
   {
     q: "Do you provide proof of insurance and workers' compensation?",
-    a: "Yes. We maintain $2,000,000 in commercial general liability coverage along with comprehensive statutory workers' compensation. Certificates of Insurance (COI) listing your property or management company as additional insured are available upon request.",
+    a: "Yes. We maintain comprehensive commercial general liability coverage along with full statutory workers' compensation. Certificates of Insurance (COI) listing your property or management company as additional insured are available upon request.",
   },
   {
     q: "Do you offer 24-hour emergency service?",
@@ -1498,13 +1498,13 @@ export type Stat = {
 export const stats: Stat[] = [
   {
     value: "Licensed",
-    label: "State-Certified Contractor",
+    label: "Electrical Contractor",
     sub: "Fully Insured",
   },
   {
-    value: "$2,000,000",
+    value: "Full",
     label: "Liability & Workers' Comp",
-    sub: "Full Insurance Protection",
+    sub: "Insurance Protection",
   },
   {
     value: "100%",
@@ -1512,18 +1512,17 @@ export const stats: Stat[] = [
     sub: "NEC & Miami-Dade Standards",
   },
   {
-    value: "Upfront",
-    label: "Written Estimates",
-    sub: "Transparent Flat-Rate Pricing",
+    value: "24/7",
+    label: "Emergency Dispatch",
+    sub: "Rapid Local Arrival",
   },
 ];
 
 export const trustBadges = [
   "Veteran Owned",
   "Licensed & Insured",
-  "$2M Coverage",
   "24/7 Live Dispatch",
-  "Upfront Written Pricing",
+  "Permitted & Inspected",
 ];
 
 export const industriesServed = [
