@@ -447,7 +447,7 @@ export const services: Service[] = [
       },
       {
         title: "Install & Commission",
-        body: "Certified journeymen deliver clean installs on aggressive commercial timelines.",
+        body: "Licensed journeymen deliver clean installs on aggressive commercial timelines.",
       },
       {
         title: "Handoff & Support",
@@ -528,7 +528,7 @@ export const services: Service[] = [
     group: "EV & Power",
     benefits: [
       "NEMA 14-50 and hardwired Level-2 installs",
-      "Tesla Wall Connector certified",
+      "Tesla Wall Connector qualified",
       "Load-managed installs on tight panels",
       "Rebate paperwork assistance",
     ],
@@ -796,7 +796,7 @@ export const services: Service[] = [
     group: "Installation",
     benefits: [
       "Smart, dimmer, three-way and motion",
-      "Lutron and Leviton certified",
+      "Lutron and Leviton trained",
       "Neutral-wire troubleshooting",
       "Scene programming included",
     ],
@@ -1457,7 +1457,7 @@ export const reviews: GoogleReview[] = [
     timeAgo: "2 months ago",
     service: "Commercial Emergency Service & Switchgear",
     positives: ["Speed", "Reliability", "Expertise"],
-    text: "As a property manager for commercial office spaces in Downtown Miami, having a reliable 24/7 electrical contractor is critical. Miami Electrician has responded to three emergency elevator and subpanel calls this past year. Every time on point, certified, and fully documented.",
+    text: "As a property manager for commercial office spaces in Downtown Miami, having a reliable 24/7 electrical contractor is critical. Miami Electrician has responded to three emergency elevator and subpanel calls this past year. Every time on point, licensed, and fully documented.",
     ownerReply: "Always a pleasure Jerome. We are proud to keep Downtown Miami facilities powered and safe around the clock.",
   },
 ];

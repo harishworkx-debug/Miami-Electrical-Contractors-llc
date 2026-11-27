@@ -42,7 +42,7 @@ export const Route = createFileRoute("/$slug")({
         },
         "ev-charger-installation-miami-fl": {
           title: "EV Charger Installation in Miami, FL",
-          desc: "Certified Level 2 EV charger installation in Miami, FL for Tesla, Rivian, and all electric vehicles. Dedicated circuits, load calculations, and permits.",
+          desc: "Licensed Level 2 EV charger installation in Miami, FL for Tesla, Rivian, and all electric vehicles. Dedicated circuits, load calculations, and permits.",
         },
         "commercial-electrician-miami-fl": {
           title: "Commercial Electrician in Miami, FL | Miami Electrical Contractors",

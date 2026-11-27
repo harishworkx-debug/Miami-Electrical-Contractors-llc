@@ -178,7 +178,7 @@ export function GoogleReviewsSection({
                 <span>Miami, FL</span>
               </div>
               <p className="text-[11px] leading-relaxed text-muted-foreground">
-                All reviews reflect verified work performed across Miami-Dade County. Independently verify our ratings and customer submissions directly on Google.
+                All reviews reflect verified work performed across Miami-Dade County. Independently verify our reviews and customer submissions directly on Google.
               </p>
               <a
                 href={site.googleBusinessProfileUrl}
@@ -206,7 +206,7 @@ export function GoogleReviewsSection({
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
               <span>
-                <strong className="text-secondary font-medium">Customer Evidence Transparency:</strong> Reviews represent authentic client service calls in South Florida. We never use fabricated or incentivized ratings.
+                <strong className="text-secondary font-medium">Customer Evidence Transparency:</strong> Reviews represent authentic client service calls in South Florida. We never use fabricated or incentivized reviews.
               </span>
             </div>
             <a

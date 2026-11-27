@@ -626,7 +626,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
     localValuePillars: [
       {
         title: "Commercial & Industrial Expertise",
-        desc: "Master electricians certified in 480V 3-phase, motor control centers, and commercial distribution switchboards.",
+        desc: "Master electricians experienced in 480V 3-phase, motor control centers, and commercial distribution switchboards.",
       },
       {
         title: "After-Hours & Weekend Scheduling",
@@ -698,7 +698,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
     ],
     localValuePillars: [
       {
-        title: "HPS & FPL Permitting Certified",
+        title: "HPS & FPL Permitting Approved",
         desc: "Experienced with both Homestead Public Services municipal grid specs and FPL South Dade utility requirements.",
       },
       {
@@ -775,7 +775,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
         desc: "Experienced with 400A-800A multi-panel distribution, home automation integration, and architectural landscape lighting.",
       },
       {
-        title: "Tree Preservation Certified Trenching",
+        title: "Tree Preservation Compliant Trenching",
         desc: "We use directional boring techniques to protect Pinecrest's protected tree canopies and luxury landscaping.",
       },
     ],
@@ -844,7 +844,7 @@ export const locationDetailsBySlug: Record<string, LocalLandingData> = {
     ],
     localValuePillars: [
       {
-        title: "Marine & Dock Power Certified",
+        title: "Marine & Dock Power Compliant",
         desc: "Specialists in shoreline electrical bonding, boat lift wiring, and NEC Article 555 marina code compliance.",
       },
       {
@@ -1098,7 +1098,7 @@ export const serviceDetailsBySlug: Record<
         "City electrical permit required for all 240V dedicated circuits; required for FPL EVolution and local utility rebates.",
     },
     whyChoose: [
-      "Certified for Tesla, ChargePoint, Rivian, and Universal Level 2 chargers",
+      "Qualified for Tesla, ChargePoint, Rivian, and Universal Level 2 chargers",
       "Properly sized wiring to prevent overheating and voltage drop",
       "Permits pulled so you can claim utility rebates and tax credits",
       "Clean conduit routing that looks sharp in any garage or driveway",
