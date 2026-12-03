@@ -159,7 +159,7 @@ function About() {
               { icon: ShieldCheck, title: "OSHA Trained" },
               { icon: Award, title: "Licensed & Insured" },
               { icon: Zap, title: "Code Compliant" },
-              { icon: Users, title: "Background Checked" },
+              { icon: Users, title: "Experienced Technicians" },
             ].map(({ icon: Icon, title }) => (
               <div
                 key={title}
