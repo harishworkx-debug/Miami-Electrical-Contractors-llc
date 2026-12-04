@@ -47,13 +47,13 @@ export type Service = {
   related: string[];
   body: string;
   group:
-    | "Repair"
-    | "Installation"
-    | "Panels & Wiring"
-    | "Lighting"
-    | "EV & Power"
-    | "Residential & Commercial"
-    | "Inspection";
+  | "Repair"
+  | "Installation"
+  | "Panels & Wiring"
+  | "Lighting"
+  | "EV & Power"
+  | "Residential & Commercial"
+  | "Inspection";
 };
 
 const WHY_US_DEFAULT = [
@@ -132,7 +132,7 @@ export const services: Service[] = [
       },
       {
         q: "How fast can you arrive?",
-        a: "60 minutes or less in most of Miami-Dade. Ocean-side and outer suburbs may add 10–20 minutes.",
+        a: "",
       },
       {
         q: "Do you charge extra at night?",
@@ -1054,7 +1054,7 @@ export const locations: Location[] = [
       "Downtown",
     ],
     neighborhoods: ["Coconut Grove", "Coral Way", "Allapattah", "Overtown", "Upper East Side"],
-    response: "60 minutes or less anywhere in the City of Miami",
+    response: "",
     image: img("photo-1535498730771-e735b998cd64"),
     isPillar: true,
     faqs: [
@@ -1473,7 +1473,7 @@ export const generalFaqs = [
   },
   {
     q: "Do you offer 24-hour emergency service?",
-    a: "Yes — a live dispatcher answers around the clock and we typically arrive within 60 minutes in Miami-Dade.",
+    a: "",
   },
   {
     q: "How do I request service?",

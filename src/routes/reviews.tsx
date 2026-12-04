@@ -66,7 +66,7 @@ function Reviews() {
             background: "radial-gradient(closest-side, oklch(0.77 0.17 68 / 0.6), transparent)",
           }}
         />
-        <div className="relative container-x py-24">
+        {/* <div className="relative container-x py-24">
           <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] items-center">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-primary border border-white/10">
@@ -109,7 +109,7 @@ function Reviews() {
               </div>
             </div>
           </div>
-        </div>
+        </div> */}
       </section>
 
       <section className="container-x py-20">

@@ -266,7 +266,7 @@ function Home() {
                   <div className="text-[10px] uppercase tracking-widest text-white/60">Licensed</div>
                 </div>
                 <div className="rounded-xl bg-white/5 p-3">
-                  <div className="text-lg font-semibold text-primary">60 min</div>
+                  <div className="text-lg font-semibold text-primary"></div>
                   <div className="text-[10px] uppercase tracking-widest text-white/60">
                     Response
                   </div>
@@ -358,9 +358,8 @@ function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className={`relative overflow-hidden rounded-3xl p-8 ${
-                  i % 3 === 0 ? "bg-secondary text-secondary-foreground" : "bg-surface"
-                }`}
+                className={`relative overflow-hidden rounded-3xl p-8 ${i % 3 === 0 ? "bg-secondary text-secondary-foreground" : "bg-surface"
+                  }`}
               >
                 {i % 3 === 0 && <div className="absolute inset-0 grid-bg opacity-30" />}
                 <div className="relative">
