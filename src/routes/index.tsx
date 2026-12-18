@@ -9,20 +9,20 @@ import { TrustCredentials } from "@/components/site/trust-credentials";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Miami Electrical Contractors LLC | Electrician Miami, FL — 24/7 Emergency" },
+      { title: "Miami Electrical Contractors LLC | 24 Hour Electrician Miami, FL (Open Now)" },
       {
         name: "description",
         content:
-          "Miami Electrical Contractors LLC — 5.0★ rated electrician in Miami, FL. 24/7 emergency electrician, electrical contractors for residential & commercial: panel upgrades, wiring, lighting, EV chargers. Call (305) 679-6434.",
+          "Miami Electrical Contractors LLC — 5.0★ rated electrician in Miami, FL open now 24/7. Licensed electrical contractors in Florida for residential & commercial: emergency electrician, panel upgrades, wiring, lighting & EV chargers. Call (305) 679-6434.",
       },
       {
         property: "og:title",
-        content: "Miami Electrical Contractors LLC | Electrician Miami, FL — 24/7 Emergency",
+        content: "Miami Electrical Contractors LLC | 24 Hour Electrician Miami, FL (Open Now)",
       },
       {
         property: "og:description",
         content:
-          "5.0★ rated licensed electrician in Miami, FL. 24/7 emergency service, panel upgrades, wiring, lighting, EV chargers. Residential & commercial electrical contractors.",
+          "5.0★ rated licensed electrician in Miami, FL open now 24/7. Residential & commercial electrical contractors in Miami, Florida for emergency service, panel upgrades, wiring, lighting & EV chargers.",
       },
       { property: "og:url", content: `${site.url}/` },
     ],

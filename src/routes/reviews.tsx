@@ -11,17 +11,17 @@ import { ExternalLink, CircleCheck as CheckCircle2 } from "lucide-react";
 export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
-      { title: "Customer Reviews | Miami Electrical Contractors" },
+      { title: "Electrician Reviews Miami | Miami Electrical Contractors LLC" },
       {
         name: "description",
         content:
-          "Read verified customer reviews for Miami Electrical Contractors from residential and commercial clients across Miami-Dade County.",
+          "Read verified 5.0★ electrician reviews in Miami for Miami Electrical Contractors LLC from residential and commercial clients across Miami-Dade County.",
       },
-      { property: "og:title", content: "Customer Reviews | Miami Electrical Contractors" },
+      { property: "og:title", content: "Electrician Reviews Miami | Miami Electrical Contractors LLC" },
       {
         property: "og:description",
         content:
-          "Read verified customer reviews for Miami Electrical Contractors from residential and commercial clients across Miami-Dade County.",
+          "Read verified 5.0★ electrician reviews in Miami for Miami Electrical Contractors LLC from residential and commercial clients across Miami-Dade County.",
       },
       { property: "og:url", content: `${site.url}/reviews` },
     ],
