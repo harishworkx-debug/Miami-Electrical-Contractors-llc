@@ -33,8 +33,20 @@ export const Route = createFileRoute("/$slug")({
       const s = loaderData.service;
       const customMeta: Record<string, { title: string; desc: string }> = {
         "emergency-electrician-miami-fl": {
-          title: "24-Hour Emergency Electrician in Miami, FL",
-          desc: "24/7 emergency electrician in Miami, FL. Fast response for power outages, smoking panels, sparking outlets, and electrical hazards. Call (305) 679-6434.",
+          title: "24 Hour Emergency Electrician Miami, FL (Open Now) | Miami Electrical Contractors LLC",
+          desc: "24 hour electrician in Miami, FL open now. Fast emergency electrical repair for power outages, smoking panels, sparking outlets & breakers. Call (305) 679-6434.",
+        },
+        "outdoor-lighting-miami-fl": {
+          title: "Outdoor & Landscape Lighting Installation Miami, FL | Miami Electrical Contractors LLC",
+          desc: "Licensed outdoor lighting contractor in Miami, FL. LED garden lighting, landscape lighting, security floodlights & marine-grade exterior fixtures. Call (305) 679-6434.",
+        },
+        "lighting-installation-miami-fl": {
+          title: "Lighting Installation & Recessed Lighting Miami, FL | Miami Electrical Contractors LLC",
+          desc: "Professional LED & recessed lighting installation in Miami, FL. Smart dimmers, indoor/outdoor lighting & commercial lighting contractors. Call (305) 679-6434.",
+        },
+        "electrical-installation-miami-fl": {
+          title: "Electrical Installation Services in Miami, FL | Miami Electrical Contractors LLC",
+          desc: "Licensed electrical installation contractor in Miami, FL for outlets, switches, panels, ceiling fans & smart home wiring. Call (305) 679-6434.",
         },
         "panel-upgrade-miami-fl": {
           title: "Electrical Panel Upgrade in Miami, FL",
