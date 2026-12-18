@@ -7,7 +7,7 @@ import { Breadcrumbs, breadcrumbSchema } from "@/components/site/breadcrumbs";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Electrical Services in Miami, FL | Miami Electrical Contractors" },
+      { title: "Electrical Services in Miami, FL | Miami Electrical Contractors LLC" },
       {
         name: "description",
         content:
@@ -15,7 +15,7 @@ export const Route = createFileRoute("/services")({
       },
       {
         property: "og:title",
-        content: "Electrical Services in Miami, FL | Miami Electrical Contractors",
+        content: "Electrical Services in Miami, FL | Miami Electrical Contractors LLC",
       },
       {
         property: "og:description",
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/services")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Electrical Services in Miami, FL | Miami Electrical Contractors",
+        content: "Electrical Services in Miami, FL | Miami Electrical Contractors LLC",
       },
       {
         name: "twitter:description",

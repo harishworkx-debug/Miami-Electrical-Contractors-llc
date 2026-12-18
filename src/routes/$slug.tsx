@@ -45,15 +45,15 @@ export const Route = createFileRoute("/$slug")({
           desc: "Licensed Level 2 EV charger installation in Miami, FL for Tesla, Rivian, and all electric vehicles. Dedicated circuits, load calculations, and permits.",
         },
         "commercial-electrician-miami-fl": {
-          title: "Commercial Electrician in Miami, FL | Miami Electrical Contractors",
+          title: "Commercial Electrician in Miami, FL | Miami Electrical Contractors LLC",
           desc: "Licensed commercial electrical contractor in Miami, FL. 3-phase power, switchgear, tenant build-outs, and commercial code corrections.",
         },
         "residential-electrician-miami-fl": {
-          title: "Residential Electrician in Miami, FL | Miami Electrical Contractors",
+          title: "Residential Electrician in Miami, FL | Miami Electrical Contractors LLC",
           desc: "Trusted residential electrician in Miami, FL. Panel upgrades, whole-home rewiring, lighting installation, and home electrical repairs.",
         },
         "electrical-repair-miami-fl": {
-          title: "Electrical Repair in Miami, FL | Miami Electrical Contractors",
+          title: "Electrical Repair in Miami, FL | Miami Electrical Contractors LLC",
           desc: "Prompt, code-compliant electrical repairs for breakers, outlets, switches, and wiring across Miami-Dade County. Call (305) 679-6434.",
         },
         "electrical-wiring-miami-fl": {
@@ -71,7 +71,7 @@ export const Route = createFileRoute("/$slug")({
       };
 
       const metaInfo = customMeta[s.slug];
-      const title = metaInfo?.title || `${s.title} in Miami, FL | Miami Electrical Contractors`;
+      const title = metaInfo?.title || `${s.title} in Miami, FL | Miami Electrical Contractors LLC`;
       const desc =
         metaInfo?.desc || `${s.short} Licensed electrical contractor. Call ${site.phone} for 24/7 service.`;
       const crumbs: Crumb[] = [
@@ -145,8 +145,8 @@ export const Route = createFileRoute("/$slug")({
     const l = loaderData.location;
     const isMiami = l.slug === "electrician-miami-fl";
     const title = isMiami
-      ? "Electrician in Miami, FL | Miami Electrical Contractors"
-      : `Electrician in ${l.city}, FL | Miami Electrical Contractors`;
+      ? "Electrician in Miami, FL | Miami Electrical Contractors LLC"
+      : `Electrician in ${l.city}, FL | Miami Electrical Contractors LLC`;
     const desc = isMiami
       ? "Licensed electrical contractor serving Miami, FL. 24/7 emergency service, residential, commercial, panel upgrades, and repairs."
       : `Licensed electrical contractor serving ${l.city}, FL. 24/7 emergency electrical service, panel upgrades, and repairs. Call ${site.phone}.`;

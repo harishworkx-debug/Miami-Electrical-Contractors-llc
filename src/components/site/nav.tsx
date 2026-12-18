@@ -66,7 +66,7 @@ export function Nav() {
             </div>
             <div className="leading-tight">
               <div className="font-display font-semibold tracking-tight text-secondary text-base md:text-lg">
-                Miami Electrical Contractors
+                Miami Electrical Contractors LLC
               </div>
             </div>
           </Link>

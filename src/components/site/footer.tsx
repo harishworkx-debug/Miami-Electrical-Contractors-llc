@@ -20,7 +20,7 @@ export function Footer() {
                 <Zap className="h-6 w-6" fill="currentColor" />
               </div>
               <div className="font-display text-lg font-semibold tracking-tight">
-                Miami Electrical Contractors
+                Miami Electrical Contractors LLC
               </div>
             </div>
             <p className="mt-6 text-sm text-white/70 max-w-xs">

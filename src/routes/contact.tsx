@@ -66,7 +66,7 @@ function Contact() {
       }
 
       // 2. Open mailto client for redundancy
-      const msg = `Hi Miami Electrical Contractors,\n\nI would like to request service:\nName: ${name}\nPhone: ${phone}\nService: ${service || "Electrical Service"}\nDetails: ${details || "None provided"}`;
+      const msg = `Hi Miami Electrical Contractors LLC,\n\nI would like to request service:\nName: ${name}\nPhone: ${phone}\nService: ${service || "Electrical Service"}\nDetails: ${details || "None provided"}`;
       window.open(
         `mailto:${site.email}?subject=Electrical Service Request - ${name}&body=${encodeURIComponent(msg)}`,
       );

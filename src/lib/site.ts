@@ -1,8 +1,8 @@
 export const site = {
   name: "Miami Electrical Contractors LLC",
   legalName: "Miami Electrical Contractors LLC",
-  tradeName: "Miami Electrical Contractors",
-  short: "Miami Electrical Contractors",
+  tradeName: "Miami Electrical Contractors LLC",
+  short: "Miami Electrical Contractors LLC",
   url: "https://www.miamielectricalcontracting.com",
   phone: "(305) 679-6434",
   phoneHref: "tel:+13056796434",

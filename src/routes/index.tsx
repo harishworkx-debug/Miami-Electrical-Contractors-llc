@@ -353,7 +353,7 @@ function Home() {
               Why choose us
             </div>
             <h2 className="mt-4 font-display text-4xl md:text-5xl font-semibold leading-tight text-secondary">
-              Why Choose Miami Electrical Contractors
+              Why Choose Miami Electrical Contractors LLC
             </h2>
             <p className="mt-5 text-muted-foreground max-w-lg">
               We're a veteran-owned electrical contractor built for the way South Florida actually
