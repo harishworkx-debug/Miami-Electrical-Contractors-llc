@@ -137,9 +137,10 @@ export function GoogleReviewsSection({
           {showTitle && (
             <>
               <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                Google Business Profile
+                Google Reviews
               </div>
               <h2 className="mt-4 font-display text-3xl md:text-5xl font-semibold leading-tight text-secondary">
+                5.0 Stars from Miami Customers
               </h2>
               <p className="mt-4 text-muted-foreground text-sm leading-relaxed">
                 Real customer experiences from homeowners, condominium managers, and local businesses across Miami-Dade.
@@ -147,23 +148,26 @@ export function GoogleReviewsSection({
             </>
           )}
 
-          {/* Authentic Google My Business Rating Badge */}
-          {/* <div className="mt-6 rounded-3xl border border-border bg-card p-6 shadow-elegant">
+          {/* Google My Business Rating Badge */}
+          <div className="mt-6 rounded-3xl border border-border bg-card p-6 shadow-elegant">
             <div className="flex items-center justify-between pb-4 border-b border-border">
               <div className="flex items-center gap-2.5">
                 <GoogleIcon className="h-7 w-7" />
                 <span className="font-semibold text-secondary text-base">Google Reviews</span>
               </div>
               <span className="rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
-                VERIFIED
+                {site.googleReviewCount} REVIEWS
               </span>
             </div>
 
             <div className="mt-5 flex items-center gap-3">
               <div>
-                <GoogleStars className="h-6 w-6" />
+                <div className="flex items-center gap-2">
+                  <span className="font-display text-4xl font-semibold text-secondary">{site.googleRating}</span>
+                  <GoogleStars className="h-5 w-5" />
+                </div>
                 <div className="mt-1.5 text-xs font-medium text-muted-foreground">
-                  Genuine Google Customer Feedback
+                  {site.googleReviewCount} Google reviews · {site.name}
                 </div>
               </div>
             </div>
@@ -189,16 +193,16 @@ export function GoogleReviewsSection({
                 <ExternalLink className="h-4 w-4" />
               </a>
             </div>
-          </div> */}
+          </div>
         </div>
 
         {/* Right Column: Google Reviews Grid */}
         <div>
-          {/* <div className="grid gap-4 md:grid-cols-2">
+          <div className="grid gap-4 md:grid-cols-2">
             {displayedReviews.map((r) => (
               <GoogleReviewCard key={r.name} review={r} />
             ))}
-          </div> */}
+          </div>
 
           {/* Customer Evidence Transparency Notice */}
           <div className="mt-6 rounded-2xl bg-surface border border-border/80 p-4 text-xs text-muted-foreground flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">

@@ -9,20 +9,20 @@ import { TrustCredentials } from "@/components/site/trust-credentials";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Miami Electrician | Electrical Contractor" },
+      { title: "Miami Electrical Contractors LLC | Electrician Miami, FL — 24/7 Emergency" },
       {
         name: "description",
         content:
-          "Licensed electrical contractor serving Miami, FL. 24/7 residential, commercial, panel upgrades, EV chargers, and emergency repairs.",
+          "Miami Electrical Contractors LLC — 5.0★ rated electrician in Miami, FL. 24/7 emergency electrician, electrical contractors for residential & commercial: panel upgrades, wiring, lighting, EV chargers. Call (305) 679-6434.",
       },
       {
         property: "og:title",
-        content: "Miami Electrician | Electrical Contractor",
+        content: "Miami Electrical Contractors LLC | Electrician Miami, FL — 24/7 Emergency",
       },
       {
         property: "og:description",
         content:
-          "Licensed electrical contractor serving Miami, FL. 24/7 residential, commercial, panel upgrades, EV chargers, and emergency repairs.",
+          "5.0★ rated licensed electrician in Miami, FL. 24/7 emergency service, panel upgrades, wiring, lighting, EV chargers. Residential & commercial electrical contractors.",
       },
       { property: "og:url", content: `${site.url}/` },
     ],
@@ -38,6 +38,48 @@ export const Route = createFileRoute("/")({
             name: f.q,
             acceptedAnswer: { "@type": "Answer", text: f.a },
           })),
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Electrician",
+          "@id": `${site.url}/#business`,
+          name: site.name,
+          telephone: site.phone,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: site.street,
+            addressLocality: site.city,
+            addressRegion: site.state,
+            postalCode: site.zip,
+            addressCountry: "US",
+          },
+          geo: { "@type": "GeoCoordinates", latitude: 25.79757, longitude: -80.1900362 },
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: site.googleRating,
+            reviewCount: site.googleReviewCount,
+            bestRating: "5",
+          },
+          openingHoursSpecification: [
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday",
+              ],
+              opens: "00:00",
+              closes: "23:59",
+            },
+          ],
+          priceRange: site.priceRange,
         }),
       },
     ],
@@ -199,12 +241,16 @@ function Home() {
               <ShieldCheck className="h-3.5 w-3.5" />
               Veteran Owned · {site.licenseShort}
             </div>
+            <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs text-white border border-white/10">
+              <Star className="h-3.5 w-3.5 fill-primary text-primary" />
+              <strong className="text-white">{site.googleRating}</strong> on Google · {site.googleReviewCount} reviews
+            </div>
             <h1 className="mt-6 font-display text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.02]">
-              <span className="text-gradient">Miami</span> Electrician &<br />
-              Electrical Contractor
+              <span className="text-gradient">Miami Electrical</span> Contractors LLC —<br />
+              Electrician in Miami, FL
             </h1>
             <p className="mt-6 max-w-xl text-lg text-white/75 leading-relaxed">
-              <strong>Miami Electrician</strong> is your trusted <Link to="/$slug" params={{ slug: "electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">Miami electrician</Link> and electrical contractor. We deliver expert <Link to="/$slug" params={{ slug: "residential-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">residential</Link> and <Link to="/$slug" params={{ slug: "commercial-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">commercial electrical services</Link>, plus <Link to="/$slug" params={{ slug: "emergency-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">emergency electrical services</Link> across South Florida. Count on us for fast <Link to="/$slug" params={{ slug: "electrical-repair-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">electrical repair</Link>, <Link to="/$slug" params={{ slug: "panel-upgrade-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">panel upgrades</Link>, <Link to="/$slug" params={{ slug: "electrical-wiring-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">wiring</Link>, <Link to="/$slug" params={{ slug: "lighting-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">lighting</Link>, <Link to="/$slug" params={{ slug: "ev-charger-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">EV chargers</Link>, and <Link to="/$slug" params={{ slug: "generator-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">generators</Link> — 24 hours a day, 7 days a week.
+              <strong>Miami Electrical Contractors LLC</strong> is your trusted <Link to="/$slug" params={{ slug: "electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">Miami electrician</Link> and electrical contractor. We deliver expert <Link to="/$slug" params={{ slug: "residential-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">residential</Link> and <Link to="/$slug" params={{ slug: "commercial-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">commercial electrical services</Link>, plus <Link to="/$slug" params={{ slug: "emergency-electrician-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">emergency electrical services</Link> across South Florida. Count on us for fast <Link to="/$slug" params={{ slug: "electrical-repair-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">electrical repair</Link>, <Link to="/$slug" params={{ slug: "panel-upgrade-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">panel upgrades</Link>, <Link to="/$slug" params={{ slug: "electrical-wiring-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">wiring</Link>, <Link to="/$slug" params={{ slug: "lighting-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">lighting</Link>, <Link to="/$slug" params={{ slug: "ev-charger-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">EV chargers</Link>, and <Link to="/$slug" params={{ slug: "generator-installation-miami-fl" }} className="text-white hover:text-primary underline decoration-white/30 underline-offset-4">generators</Link> — 24 hours a day, 7 days a week.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -307,7 +353,7 @@ function Home() {
               Why choose us
             </div>
             <h2 className="mt-4 font-display text-4xl md:text-5xl font-semibold leading-tight text-secondary">
-              Why Choose Miami Electrician
+              Why Choose Miami Electrical Contractors
             </h2>
             <p className="mt-5 text-muted-foreground max-w-lg">
               We're a veteran-owned electrical contractor built for the way South Florida actually
@@ -773,9 +819,7 @@ function Home() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary mt-0.5" />{" "}
                 <span>
-                  {site.city}, {site.state} {site.zip}
-                  <br />
-                  <span className="text-sm text-secondary/70">{site.street}</span>
+                  {site.street}, {site.city}, {site.state} {site.zip}
                 </span>
               </div>
               <div className="flex items-start gap-3">
@@ -791,8 +835,8 @@ function Home() {
           </div>
           <div className="overflow-hidden rounded-3xl border border-border shadow-elegant">
             <iframe
-              title="Miami, FL service area map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114964.38942699257!2d-80.29949851624647!3d25.78254531238459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b0a20ec8c111%3A0xff96f271ddad4f65!2sMiami%2C%20FL!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus"
+              title="Miami Electrical Contractors LLC — 2121 Biscayne Blvd #1099, Miami, FL 33137"
+              src={site.mapEmbedUrl}
               width="100%"
               height="450"
               style={{ border: 0 }}

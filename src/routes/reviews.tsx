@@ -36,17 +36,17 @@ export const Route = createFileRoute("/reviews")({
           url: `${site.url}/reviews`,
           name: `Customer Reviews & Verified Evidence | ${site.name}`,
           description: "Customer testimonials and verified project evidence from Miami and South Florida homeowners and businesses.",
-          isPartOf: {
-            "@type": "WebSite",
-            "@id": `${site.url}/#website`,
-            name: site.name,
-            url: site.url,
-          },
           about: {
             "@type": "Electrician",
             "@id": `${site.url}/#business`,
             name: site.name,
             sameAs: [site.googleBusinessProfileUrl],
+            aggregateRating: {
+              "@type": "AggregateRating",
+              ratingValue: site.googleRating,
+              reviewCount: site.googleReviewCount,
+              bestRating: "5",
+            },
           },
         }),
       },
@@ -110,6 +110,24 @@ function Reviews() {
             </div>
           </div>
         </div> */}
+        <div className="relative container-x py-16">
+          <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-primary border border-white/10">
+            <GoogleIcon className="h-4 w-4" />
+            Verified Google Reviews
+          </div>
+          <h1 className="mt-5 font-display text-4xl md:text-6xl font-semibold leading-[1.05]">
+            Client reviews from <span className="text-gradient">South Florida</span>.
+          </h1>
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            <div className="flex items-center gap-2 rounded-2xl glass-dark px-5 py-3">
+              <span className="font-display text-3xl font-semibold text-white">{site.googleRating}</span>
+              <GoogleStars className="h-5 w-5" />
+            </div>
+            <p className="text-white/70 text-sm">
+              {site.googleReviewCount} verified Google reviews for {site.name}
+            </p>
+          </div>
+        </div>
       </section>
 
       <section className="container-x py-20">

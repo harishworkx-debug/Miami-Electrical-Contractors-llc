@@ -6,12 +6,12 @@ import { site, locations, services } from "@/lib/site";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact a Miami Electrician" },
+      { title: "Contact Miami Electrical Contractors LLC | 24/7 Electrician Miami" },
       {
         name: "description",
-        content: `Contact Miami Electrical Contractors for 24/7 emergency dispatch and electrical service across Miami-Dade County. Call ${site.phone}.`,
+        content: `Contact Miami Electrical Contractors LLC for 24/7 emergency electrician dispatch and electrical service across Miami-Dade County. Call ${site.phone} or visit 2121 Biscayne Blvd #1099, Miami, FL 33137.`,
       },
-      { property: "og:title", content: "Contact a Miami Electrician" },
+      { property: "og:title", content: "Contact Miami Electrical Contractors LLC | 24/7 Electrician Miami" },
       {
         property: "og:description",
         content: "24/7 dispatched mobile electrical service across Miami-Dade County. Call or request service.",
@@ -240,13 +240,13 @@ function Contact() {
             </div>
             <div className="mt-2 font-display text-2xl font-semibold">{site.name}</div>
             <p className="mt-2 text-xs text-white/70 leading-relaxed">
-              We operate as a licensed service-area electrical contractor. Our fully equipped mobile vans are dispatched directly to homes and commercial facilities across all Miami-Dade municipalities.
+              Licensed & insured electrical contractor located at 2121 Biscayne Blvd #1099, Miami, FL 33137. Our fully equipped mobile vans are dispatched directly to homes and commercial facilities across all Miami-Dade municipalities.
             </p>
             <ul className="mt-6 space-y-4 text-sm">
               <li className="flex gap-3">
                 <MapPin className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                 <span>
-                  <strong>Dispatch Region:</strong> Greater Miami, FL 33101
+                  <strong>Office:</strong> {site.street}, {site.city}, {site.state} {site.zip}
                   <br />
                   <span className="text-white/70">Mobile Fleet Serving All of Miami-Dade County</span>
                 </span>
@@ -276,8 +276,8 @@ function Contact() {
 
           <div className="overflow-hidden rounded-3xl border border-border shadow-elegant">
             <iframe
-              title="Miami, FL service area map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114964.38942699257!2d-80.29949851624647!3d25.78254531238459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b0a20ec8c111%3A0xff96f271ddad4f65!2sMiami%2C%20FL!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus"
+              title="Miami Electrical Contractors LLC — 2121 Biscayne Blvd #1099, Miami, FL 33137"
+              src={site.mapEmbedUrl}
               width="100%"
               height="500"
               style={{ border: 0 }}

@@ -20,12 +20,11 @@ export function Footer() {
                 <Zap className="h-6 w-6" fill="currentColor" />
               </div>
               <div className="font-display text-lg font-semibold tracking-tight">
-                Miami Electrician
+                Miami Electrical Contractors
               </div>
             </div>
             <p className="mt-6 text-sm text-white/70 max-w-xs">
-              Veteran-owned electrical contractor serving residential, commercial and industrial
-              clients across South Florida — 24 hours a day.
+              Veteran-owned electrical contractor in Miami, FL — serving residential, commercial and industrial clients across South Florida — 24 hours a day.
             </p>
             <div className="mt-6 flex gap-3">
               <a href={site.phoneHref} className="btn-primary text-sm">

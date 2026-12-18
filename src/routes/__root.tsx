@@ -95,7 +95,14 @@ const orgSchema = {
     postalCode: site.zip,
     addressCountry: "US",
   },
-  geo: { "@type": "GeoCoordinates", latitude: 25.7617, longitude: -80.1918 },
+  geo: { "@type": "GeoCoordinates", latitude: 25.79757, longitude: -80.1900362 },
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: site.googleRating,
+    reviewCount: site.googleReviewCount,
+    bestRating: "5",
+  },
+  priceRange: site.priceRange,
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -116,7 +123,6 @@ const orgSchema = {
     "Pinecrest",
     "North Miami",
   ],
-  priceRange: "$$",
 };
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -124,11 +130,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Miami Electrician | Electrical Contractor" },
+      { title: "Miami Electrical Contractors LLC | Electrician in Miami, FL — 24/7" },
       {
         name: "description",
         content:
-          "Licensed electrical contractor serving Miami, FL. 24/7 residential, commercial, panel upgrades, and emergency electrical service.",
+          "Miami Electrical Contractors LLC — licensed & insured electrician in Miami, FL. 5.0★ rated, 24/7 emergency electrician, panel upgrades, wiring, commercial & residential electrical service. Call (305) 679-6434.",
       },
       { name: "author", content: site.name },
       { name: "theme-color", content: "#0B1320" },

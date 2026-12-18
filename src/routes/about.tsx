@@ -7,7 +7,7 @@ import { TrustCredentials } from "@/components/site/trust-credentials";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Our Miami Electrical Contracting Team" },
+      { title: "About Miami Electrical Contractors LLC | Licensed Electrician Miami, FL" },
       {
         name: "description",
         content:
