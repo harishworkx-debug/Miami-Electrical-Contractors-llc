@@ -1049,7 +1049,7 @@ export const locations: Location[] = [
     region: "Miami, FL",
     hero: "Miami's veteran-owned electrical contractor — 24/7 service across the city.",
     intro:
-      "Miami Electrician is a licensed, veteran-owned electrical contractor headquartered in Miami, FL. We serve every neighborhood in the city — from Downtown high-rises and Brickell condos to single-family homes in the Grove and warehouses off the Palmetto — around the clock.",
+      "Miami Electrical Contractors LLC is a licensed, veteran-owned electrical contractor headquartered in Miami, FL. We serve every neighborhood in the city — from Downtown high-rises and Brickell condos to single-family homes in the Grove and warehouses off the Palmetto — around the clock.",
     landmarks: [
       "Wynwood",
       "Design District",
