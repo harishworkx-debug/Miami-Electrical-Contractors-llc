@@ -131,6 +131,9 @@ export function Footer() {
             <Link to="/about" className="hover:text-white">
               About
             </Link>
+            <Link to="/reviews" className="hover:text-white">
+              Reviews
+            </Link>
             <Link to="/contact" className="hover:text-white">
               Contact
             </Link>

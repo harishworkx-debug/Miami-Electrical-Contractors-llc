@@ -9,6 +9,7 @@ const primaryLinks = [
 ] as const;
 
 const tailLinks = [
+  { to: "/reviews", label: "Reviews" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
